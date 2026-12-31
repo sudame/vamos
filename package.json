@@ -16,6 +16,6 @@
   },
   "overrides": {
     "glob": "15.0.17",
-    "node-html-parser": "9.0.23"
+    "node-html-parser": "9.0.24"
   }
 }
