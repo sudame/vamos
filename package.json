@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@fontsource-variable/literata": "6.0.2",
+    "@fontsource-variable/literata": "6.0.3",
     "preact": "11.3.0"
   },
   "devDependencies": {
@@ -16,6 +16,6 @@
   },
   "overrides": {
     "glob": "15.0.20",
-    "node-html-parser": "9.0.25"
+    "node-html-parser": "9.1.0"
   }
 }
